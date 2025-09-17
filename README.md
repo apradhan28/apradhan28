@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+Washington and Lee University '28
+
+Computer Science and Economics Double Major
+
 <!--
 **apradhan28/apradhan28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
